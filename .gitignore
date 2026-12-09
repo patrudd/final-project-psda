@@ -1,0 +1,12 @@
+# Dependencies & build
+node_modules/
+dist/
+.vercel/
+
+# Logs & OS files
+*.log
+.DS_Store
+
+# Raw reference PDFs & CSVs (compiled JSON lives in public/data/spotify_tracks.json)
+*.pdf
+*.csv

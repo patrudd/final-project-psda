@@ -1,0 +1,85 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    color-scheme: dark;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    letter-spacing: -0.025em;
+  }
+
+  code,
+  pre,
+  kbd,
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Linear-style elevated surface with top-edge inner highlight */
+.surface-card {
+  background-color: var(--bg-surface-1);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--highlight-top);
+}
+
+.surface-elevated {
+  background-color: var(--bg-surface-2);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--highlight-top);
+}
+
+/* Colorblind-safe subtle diagonal hatch for swap/collision states */
+.pattern-hatch-rose {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(244, 63, 94, 0.24),
+    rgba(244, 63, 94, 0.24) 4px,
+    rgba(244, 63, 94, 0.08) 4px,
+    rgba(244, 63, 94, 0.08) 8px
+  );
+}
+
+.pattern-hatch-amber {
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(245, 158, 11, 0.22),
+    rgba(245, 158, 11, 0.22) 4px,
+    rgba(245, 158, 11, 0.07) 4px,
+    rgba(245, 158, 11, 0.07) 8px
+  );
+}
+
+/* Minimal custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+/* Visible keyboard focus ring */
+:focus-visible {
+  outline: 2px solid var(--accent-brand);
+  outline-offset: 2px;
+}
